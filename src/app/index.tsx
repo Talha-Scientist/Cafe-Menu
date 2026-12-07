@@ -1,11 +1,11 @@
-
+import { useState } from 'react';
 import {
-    FlatList,
-    Pressable,
-    SafeAreaView,
-    StyleSheet,
-    Text,
-    View
+  FlatList,
+  Pressable,
+  SafeAreaView,
+  StyleSheet,
+  Text,
+  View
 } from 'react-native';
 
 import MenuCard from '../components/MenuCard';
